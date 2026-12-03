@@ -20,13 +20,4 @@ I'm from the Netherlands, and I have a passion for **BMW** and **programming**.
 
 Feel free to check out my repositories! 🚀
 
-If you want to contact me send me a DM on discord. Username is **kalfsbeek**
-
-<br>
-<div align="center">
-
-<a href="https://discord.com/users/1062101281197539359/">
-    <img align="center" src="https://discord.c99.nl/widget/theme-3/1062101281197539359.png">
-</a>
-
-<br>
+If you want to contact me send me an email: finn@quickdown.nl
